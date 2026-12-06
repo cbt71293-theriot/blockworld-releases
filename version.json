@@ -1,0 +1,1 @@
+{"apkUrl":"https://raw.githubusercontent.com/cbt71293-theriot/blockworld-releases/main/BlockWorld.apk","changelog":"Update checks now follow Dad's rules: no internet means no check at all, and if you're already current the app says nothing. The update feed is live on GitHub, so future updates will reach every device automatically.","versionCode":6,"versionName":"1.4.1"}
